@@ -131,7 +131,7 @@ def render_printable_report_html(
     dispositions = dispositions or {}
     workload = workload or {}
     followups = followups or {}
-    title = "区县宽带区域性障碍研判日报" if daily else f"近 {insights['days']} 天宽带区域性障碍治理周期报告"
+    title = "通通哨兵 · 区县宽带区域隐患研判日报" if daily else f"通通哨兵 · 近 {insights['days']} 天宽带区域隐患治理周期报告"
     date_str = insights.get("last", "")
     periods = insights.get("periods", ["", "", "", ""])
     focus_df = summary_df[summary_df["预警级别"] == "重点预警"] if not summary_df.empty else pd.DataFrame()
